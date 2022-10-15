@@ -15,3 +15,14 @@ Before beginning make sure the Word application is set up on your computer.
 6. Click  **New**
 7. Select **Type of Source** from the dropdown menu.
 8. Fill in the source's information that is provided on the source document in the _Bibliography Fields for MLA_.
+9. Click **OK** when you are done.
+10.The created citations will automatically be placed under _Current List_.
+11. To create more citations, repeat steps 1-9. Once you are done, click **Close**
+# How to insert a Works Cited using the integrated plugin in Word. 
+1. Under the References tab in the the toolbar, in _Citations and Bibliography_, click on **Bibliography**.
+2. In the dropdown menu, select **Works Cited**.
+3. To update the list, Click on the formatted Works Cited. Click on update **Citations and Bibliography**
+# Results:
+You have now completed the Works cited page for the MLA research paper.
+# Reference:
+**Components of a website article entry.**
