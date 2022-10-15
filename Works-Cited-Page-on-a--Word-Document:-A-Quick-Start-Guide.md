@@ -8,7 +8,10 @@ Before beginning make sure the Word application is set up on your computer.
 # Tasks:
 ## How to input sources into the Manage Sources plug.
 1. Open Word
-2. Create a **New Blank** document
+2. Create a **New Blank** document that is provided on the source document in the b
 3. In the _Toolbar,_ click on **References**
 4. Under _Citations & Bibliography,_ check that_ Style_ is set to **MLA** by using the dropdown button.
 5. Click on **Manage Sources**. A _Source Manager_ window will popup.
+6. Click  **New**
+7. Select **Type of Source** from the dropdown menu.
+8. Fill in the source's information that is provided on the source document in the _Bibliography Fields for MLA_.
