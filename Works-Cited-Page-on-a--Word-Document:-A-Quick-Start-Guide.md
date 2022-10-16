@@ -17,6 +17,8 @@ Before beginning make sure the Word application is set up on your computer.
 
 
 4. Under _Citations & Bibliography,_ check that_ Style_ is set to **MLA** by using the dropdown button.
+<img width="318" alt="image" src="https://user-images.githubusercontent.com/115130396/196037664-789e3c96-00a8-4501-a1b2-b8fda7962a41.png">
+
 5. Click on **Manage Sources**. A _Source Manager_ window will popup.
 6. Click  **New**
 7. Select **Type of Source** from the dropdown menu.
