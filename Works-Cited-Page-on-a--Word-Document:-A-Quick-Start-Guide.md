@@ -20,9 +20,16 @@ Before beginning make sure the Word application is set up on your computer.
 <img width="318" alt="image" src="https://user-images.githubusercontent.com/115130396/196037664-789e3c96-00a8-4501-a1b2-b8fda7962a41.png">
 
 5. Click on **Manage Sources**. A _Source Manager_ window will popup.
+<img width="588" alt="image" src="https://user-images.githubusercontent.com/115130396/196037796-078632a8-bbc4-4495-af54-d2a5b07cacc2.png">
+
 6. Click  **New**
 7. Select **Type of Source** from the dropdown menu.
+# Create Source
+<img width="586" alt="image" src="https://user-images.githubusercontent.com/115130396/196037858-acd68655-65ed-4b1a-8198-e21c7e523bd0.png">
+
 8. Fill in the source's information that is provided on the source document in the _Bibliography Fields for MLA_.
+<img width="517" alt="image" src="https://user-images.githubusercontent.com/115130396/196038002-f43bf6f7-fe78-47d6-8282-5c495ab1628f.png">
+
 9. Click **OK** when you are done.
 10.The created citations will automatically be placed under _Current List_.
 11. To create more citations, repeat steps 1-9. Once you are done, click **Close**
@@ -30,7 +37,12 @@ Before beginning make sure the Word application is set up on your computer.
 1. Under the References tab in the the toolbar, in _Citations and Bibliography_, click on **Bibliography**.
 2. In the dropdown menu, select **Works Cited**.
 3. To update the list, Click on the formatted Works Cited. Click on update **Citations and Bibliography**
+<img width="520" alt="image" src="https://user-images.githubusercontent.com/115130396/196038044-98e7d752-fc4a-4c69-8b52-048ee7057017.png">
+
 # Results:
 You have now completed the Works cited page for the MLA research paper.
 # Reference:
+
+
 **Components of a website article entry.**
+<img width="600" alt="image" src="https://user-images.githubusercontent.com/115130396/196038202-b2df24f8-33d0-425f-9cdd-67b4c3f078f5.png">
