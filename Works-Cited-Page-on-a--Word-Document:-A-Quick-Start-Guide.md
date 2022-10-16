@@ -10,6 +10,12 @@ Before beginning make sure the Word application is set up on your computer.
 1. Open Word
 2. Create a **New Blank** document that is provided on the source document in the b
 3. In the _Toolbar,_ click on **References**
+<img width="592" alt="image" src="https://user-images.githubusercontent.com/115130396/196037558-7598465f-50e6-4246-a58b-52f134ecd919.png">
+
+
+
+
+
 4. Under _Citations & Bibliography,_ check that_ Style_ is set to **MLA** by using the dropdown button.
 5. Click on **Manage Sources**. A _Source Manager_ window will popup.
 6. Click  **New**
