@@ -7,4 +7,6 @@ You can the Calculator to:
 * Multiply numbers
 ....
 ###  Example
-__In this section provide an example of the conceptual information you plan to provide. A specific example often helps your user better understand a concept._
+_In this section provide an example of the conceptual information you plan to provide. A specific example often helps your user better understand a concept._
+Calculator app comes in various flavors, depending on your needs:
+* Basic...etc
