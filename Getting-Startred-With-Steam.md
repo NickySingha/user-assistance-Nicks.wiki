@@ -30,9 +30,11 @@ to be able to add friends, you need to be logged into your Steam account.
 1. Open the Steam client.
 2. Click on the footer of the client menu, where it says "Friends&Chat"
  <img width="637" alt="image" src="https://user-images.githubusercontent.com/115130396/200250771-1f40335f-c089-4528-af5e-57449c54bc14.png">
-3. Click on the add friend icon
+3. Click on the add friend icon.
  <img width="228" alt="image" src="https://user-images.githubusercontent.com/115130396/200250980-cb06e1a2-5487-469b-8e5b-1f921ca79d6f.png">
 4. You will be redirected to the Add Friends menu, where you can input your friend's profile name.
  <img width="496" alt="image" src="https://user-images.githubusercontent.com/115130396/200251424-14e501ba-2f2e-464d-b8c9-54c5d193928f.png">
 5. After input, press Enter. It will display users found with that username
 6. When you find your friend, click on the "Add as Friend" button
+ <img width="639" alt="image" src="https://user-images.githubusercontent.com/115130396/200392457-13b2e550-74a5-4b00-9a79-ace6690b6e82.png">
+
