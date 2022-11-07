@@ -36,5 +36,5 @@ to be able to add friends, you need to be logged into your Steam account.
  <img width="496" alt="image" src="https://user-images.githubusercontent.com/115130396/200251424-14e501ba-2f2e-464d-b8c9-54c5d193928f.png">
 5. After input, press Enter. It will display users found with that username
 6. When you find your friend, click on the "Add as Friend" button
- <img width="639" alt="image" src="https://user-images.githubusercontent.com/115130396/200392457-13b2e550-74a5-4b00-9a79-ace6690b6e82.png">
+  <img width="639" alt="image" src="https://user-images.githubusercontent.com/115130396/200392457-13b2e550-74a5-4b00-9a79-ace6690b6e82.png">
 
